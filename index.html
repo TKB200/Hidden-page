@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Retro Fashion Store — 2000s</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="mast">
+      <img src="https://media.giphy.com/media/3oEjI6SIIHBdRxXI40/giphy.gif" alt="sparkle" class="spark">
+      <h1>Retro Fashion Store</h1>
+      <marquee behavior="scroll" direction="left">NEW: Low-rise jeans • Crop tops • Glitter belts • Flashy sneakers</marquee>
+    </header>
+
+    <div class="topbar">
+      <div class="logo">WELCOME</div>
+      <div class="search">
+        <input id="q" placeholder="Search items..." />
+        <button id="searchBtn">Search</button>
+      </div>
+      <div class="cart">Cart: <span id="cartCount">0</span> <button id="viewCart">View</button></div>
+    </div>
+
+    <main>
+      <section class="sidebar">
+        <h3>Categories</h3>
+        <ul>
+          <li><a href="#" data-cat="all">All</a></li>
+          <li><a href="#" data-cat="tops">Tops</a></li>
+          <li><a href="#" data-cat="bottoms">Bottoms</a></li>
+          <li><a href="#" data-cat="accessories">Accessories</a></li>
+        </ul>
+      </section>
+
+      <section class="content">
+        <h2>Featured</h2>
+        <div id="products" class="grid">
+          <!-- products rendered by JS -->
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <img src="https://media.giphy.com/media/l0HlQ7LRalXQkPDqU/giphy.gif" alt="bling" class="bling">
+        <p>© 2004 — Retro Fashion Store — Made with glitter</p>
+      </div>
+    </footer>
+
+    <div id="cartModal" class="modal">
+      <div class="modal-content">
+        <h3>Your Cart</h3>
+        <div id="cartItems"></div>
+        <div class="modal-actions">
+          <button id="closeCart">Close</button>
+          <button id="checkout">Checkout</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
